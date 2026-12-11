@@ -1,0 +1,4 @@
+numpy>=1.24
+matplotlib>=3.7
+# pillow            # optional: only for make_icon.py
+# pyinstaller       # optional: installed by build_exe.bat if missing
